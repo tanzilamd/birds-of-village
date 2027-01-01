@@ -8,7 +8,7 @@
   "main": "./workers/app.ts",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat"],
-  "vars": { "APP_ENV": "production" },
+  "vars": { "APP_ENV": "production", "TELEGRAM_CHAT_ID": "1397697548" },
 
   // আসল দোকানের ডেটাবেজ (D1)। Cloudflare-এ ডেটাবেজ বানিয়ে তার Database ID নিচে বসান।
   "d1_databases": [
