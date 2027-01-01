@@ -15,7 +15,7 @@
     {
       "binding": "DB",
       "database_name": "birds-of-village-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "176cf233-8fc9-4c96-a51a-eaa75442b0fd",
       "migrations_dir": "migrations"
     }
   ],
