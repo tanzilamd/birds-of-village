@@ -1,0 +1,51 @@
+{
+  // এই ফাইল Cloudflare-কে বলে ওয়েবসাইটটি কীভাবে চালাতে হবে। এখানে কোনো পাসওয়ার্ড বা গোপন key লিখবেন না।
+  // This file tells Cloudflare how to run the website. Never put a password or a secret key in it.
+  "$schema": "node_modules/wrangler/config-schema.json",
+
+  // Cloudflare-এ বানানো Worker-এর নাম আর এই নাম হুবহু এক হতে হবে।
+  "name": "birds-of-village",
+  "main": "./workers/app.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": { "APP_ENV": "production" },
+
+  // আসল দোকানের ডেটাবেজ (D1)। Cloudflare-এ ডেটাবেজ বানিয়ে তার Database ID নিচে বসান।
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "birds-of-village-db",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+
+  // ছবি রাখার আলাদা জায়গা (R2)। না থাকলেও ওয়েবসাইট চলে, ছবি তখন ডেটাবেজেই থাকে।
+  // R2 চালু করে "birds-of-village-media" নামে bucket বানানোর পর নিচের লাইনের শুরুর // দুটি মুছে দিন।
+  // "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "birds-of-village-media" }],
+
+  // নিজের ডোমেইন জুড়তে নিচের দুই লাইনের শুরুর // মুছে ডোমেইনের নাম বসান। ডোমেইনটি আগে একই Cloudflare অ্যাকাউন্টে যোগ করা থাকতে হবে।
+  // "routes": [{ "pattern": "example.com", "custom_domain": true }],
+  // "workers_dev": false,
+
+  // একটি পাতা বানাতে কয়েকবার ডেটাবেজে যেতে হয়। এটি Cloudflare-কে ওয়েবসাইট ডেটাবেজের কাছাকাছি চালাতে বলে, তাই অপেক্ষা কমে।
+  "placement": { "mode": "smart" },
+
+  // প্রতি ঘণ্টার কাজ: পুরোনো সেশন মোছা, আটকে থাকা নোটিফিকেশন আবার পাঠানো, সন্ধ্যার সারাংশ, নতুন ভিডিও আনা।
+  "triggers": { "crons": ["0 * * * *"] },
+
+  // পরীক্ষার কপি (Preview)। এর ডেটাবেজ আলাদা, তাই পরীক্ষা করতে গিয়ে আসল অর্ডার নষ্ট হয় না।
+  // Preview ব্যবহার করতে চাইলে তবেই দ্বিতীয় একটি ডেটাবেজ বানিয়ে তার ID এখানে বসান। আসল ডেটাবেজের ID এখানে কখনো দেবেন না।
+  "previews": {
+    "vars": { "APP_ENV": "preview" },
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_name": "birds-of-village-preview-db",
+        "database_id": "11111111-1111-1111-1111-111111111111"
+      }
+    ]
+  },
+
+  "observability": { "enabled": true }
+}

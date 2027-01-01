@@ -1,0 +1,8 @@
+{
+  // Only for the automated tests. They use both D1 and R2, whatever the real configuration has switched on.
+  "name": "birds-of-village-tests",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [{ "binding": "DB", "database_name": "tests", "database_id": "tests" }],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "tests" }]
+}

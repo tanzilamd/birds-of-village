@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 480" width="1120" height="480" role="img" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Vrinda',sans-serif">
+  <title>অর্ডারের ধাপ</title>
+  <defs><marker id="leaf" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b4d3a"/></marker><marker id="leaf-s" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M10 0L0 5L10 10z" fill="#1b4d3a"/></marker><marker id="coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b23f1b"/></marker><marker id="coral-s" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M10 0L0 5L10 10z" fill="#b23f1b"/></marker><marker id="soft" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4a5a51"/></marker><marker id="soft-s" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M10 0L0 5L10 10z" fill="#4a5a51"/></marker><marker id="sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f86c1"/></marker><marker id="sky-s" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M10 0L0 5L10 10z" fill="#2f86c1"/></marker></defs>
+  <rect width="1120" height="480" fill="#ffffff"/>
+  <rect x="20" y="60" width="158" height="74" rx="12" fill="#f1f7f3" stroke="#1b4d3a" stroke-width="1.5"/>
+  <text x="99.0" y="93.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">নতুন</text>
+  <text x="99.0" y="117.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">কাস্টমার অর্ডার দিলেন</text>
+  <rect x="250" y="60" width="158" height="74" rx="12" fill="#f1f7f3" stroke="#1b4d3a" stroke-width="1.5"/>
+  <text x="329.0" y="93.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">নিশ্চিত</text>
+  <text x="329.0" y="117.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">ফোনে কথা হয়েছে</text>
+  <rect x="480" y="60" width="158" height="74" rx="12" fill="#f1f7f3" stroke="#1b4d3a" stroke-width="1.5"/>
+  <text x="559.0" y="93.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">প্রস্তুত হচ্ছে</text>
+  <text x="559.0" y="117.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">প্যাক করছেন</text>
+  <rect x="710" y="60" width="158" height="74" rx="12" fill="#f1f7f3" stroke="#1b4d3a" stroke-width="1.5"/>
+  <text x="789.0" y="93.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">পাঠানো হয়েছে</text>
+  <text x="789.0" y="117.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">কুরিয়ারে দিয়েছেন</text>
+  <rect x="940" y="60" width="162" height="74" rx="12" fill="#1b4d3a" stroke="#1b4d3a" stroke-width="1.5"/>
+  <text x="1021.0" y="93.0" font-size="17" font-weight="600" fill="#ffffff" text-anchor="middle">ডেলিভারি সম্পন্ন</text>
+  <text x="1021.0" y="117.0" font-size="15" font-weight="400" fill="#dfeee5" text-anchor="middle">কাস্টমার পেয়েছেন</text>
+  <path d="M180 97.0 L246 97.0" fill="none" stroke="#1b4d3a" stroke-width="2" marker-end="url(#leaf)" stroke-linejoin="round"/>
+  <path d="M410 97.0 L476 97.0" fill="none" stroke="#1b4d3a" stroke-width="2" marker-end="url(#leaf)" stroke-linejoin="round"/>
+  <path d="M640 97.0 L706 97.0" fill="none" stroke="#1b4d3a" stroke-width="2" marker-end="url(#leaf)" stroke-linejoin="round"/>
+  <path d="M870 97.0 L936 97.0" fill="none" stroke="#1b4d3a" stroke-width="2" marker-end="url(#leaf)" stroke-linejoin="round"/>
+  <rect x="135" y="196" width="158" height="74" rx="12" fill="#fdeec6" stroke="#efb02c" stroke-width="1.5"/>
+  <text x="214.0" y="229.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">অপেক্ষমাণ</text>
+  <text x="214.0" y="253.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">ফোনে পাননি, পরে করবেন</text>
+  <path d="M99 136 L99 233 L131 233" fill="none" stroke="#1b4d3a" stroke-width="2" marker-end="url(#leaf)" stroke-linejoin="round"/>
+  <path d="M295 233 L329 233 L329 138" fill="none" stroke="#1b4d3a" stroke-width="2" marker-end="url(#leaf)" stroke-linejoin="round"/>
+  <path d="M350 58 L350 30 L770 30 L770 56" fill="none" stroke="#4a5a51" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#soft)" stroke-linejoin="round"/>
+  <text x="560" y="22" font-size="14" font-weight="400" fill="#4a5a51" text-anchor="middle">ছোট পার্সেলে মাঝের ধাপ বাদ দেওয়া যায়</text>
+  <rect x="300" y="330" width="250" height="74" rx="12" fill="#fdf0e9" stroke="#b23f1b" stroke-width="1.5"/>
+  <text x="425.0" y="363.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">বাতিল</text>
+  <text x="425.0" y="387.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">পাঠানোর আগে যেকোনো ধাপ থেকে</text>
+  <rect x="790" y="330" width="250" height="74" rx="12" fill="#fdf0e9" stroke="#b23f1b" stroke-width="1.5"/>
+  <text x="915.0" y="363.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">ফেরত এসেছে</text>
+  <text x="915.0" y="387.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">পাঠানোর পর বা ডেলিভারির পরও</text>
+  <path d="M60 136 L60 367 L296 367" fill="none" stroke="#b23f1b" stroke-width="2" marker-end="url(#coral)" stroke-linejoin="round"/>
+  <path d="M214 272 L214 345 L296 345" fill="none" stroke="#b23f1b" stroke-width="2" marker-end="url(#coral)" stroke-linejoin="round"/>
+  <path d="M380 136 L380 326" fill="none" stroke="#b23f1b" stroke-width="2" marker-end="url(#coral)" stroke-linejoin="round"/>
+  <path d="M530 136 L530 326" fill="none" stroke="#b23f1b" stroke-width="2" marker-end="url(#coral)" stroke-linejoin="round"/>
+  <path d="M830 136 L830 326" fill="none" stroke="#b23f1b" stroke-width="2" marker-end="url(#coral)" stroke-linejoin="round"/>
+  <path d="M1010 136 L1010 326" fill="none" stroke="#b23f1b" stroke-width="2" marker-end="url(#coral)" stroke-linejoin="round"/>
+  <text x="20" y="436" font-size="16.5" font-weight="600" fill="#18231d" text-anchor="start">স্টক কমে অর্ডার আসামাত্র, আর বাতিল হলে নিজে থেকে ফিরে আসে। ফেরত এলে পণ্য ভালো আছে কি না আপনি জানাবেন।</text>
+  <text x="20" y="462" font-size="16.5" font-weight="600" fill="#18231d" text-anchor="start">বিক্রির হিসাবে ওঠে শুধু "ডেলিভারি সম্পন্ন" হলে।</text>
+</svg>

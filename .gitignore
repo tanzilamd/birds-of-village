@@ -1,0 +1,24 @@
+# Installed or built, never stored
+node_modules/
+build/
+.react-router/
+.wrangler/
+
+# Secrets
+.dev.vars*
+.env
+.env.*
+!.env.example
+
+# Customer data
+*backup*.json
+*backup*.sql
+restore*.sql
+orders*.csv
+
+# Computer and editor leftovers
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

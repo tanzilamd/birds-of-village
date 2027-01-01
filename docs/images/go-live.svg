@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" width="1120" height="420" role="img" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Vrinda',sans-serif">
+  <title>ZIP থেকে চালু দোকান পর্যন্ত ধাপ</title>
+  <defs><marker id="leaf" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b4d3a"/></marker><marker id="leaf-s" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M10 0L0 5L10 10z" fill="#1b4d3a"/></marker><marker id="coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b23f1b"/></marker><marker id="coral-s" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M10 0L0 5L10 10z" fill="#b23f1b"/></marker><marker id="soft" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4a5a51"/></marker><marker id="soft-s" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M10 0L0 5L10 10z" fill="#4a5a51"/></marker><marker id="sky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f86c1"/></marker><marker id="sky-s" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M10 0L0 5L10 10z" fill="#2f86c1"/></marker></defs>
+  <rect width="1120" height="420" fill="#ffffff"/>
+  <rect x="20" y="40" width="196" height="118" rx="12" fill="#f1f7f3" stroke="#1b4d3a" stroke-width="1.5"/>
+  <text x="118.0" y="84.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">১. ZIP খুলুন</text>
+  <text x="118.0" y="108.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">নিজের কম্পিউটারে</text>
+  <text x="118.0" y="130.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">একটি ফোল্ডারে</text>
+  <path d="M218 99 L238 99" fill="none" stroke="#1b4d3a" stroke-width="2" marker-end="url(#leaf)" stroke-linejoin="round"/>
+  <rect x="241" y="40" width="196" height="118" rx="12" fill="#f1f7f3" stroke="#1b4d3a" stroke-width="1.5"/>
+  <text x="339.0" y="84.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">২. GitHub-এ রাখুন</text>
+  <text x="339.0" y="108.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">Private repository</text>
+  <text x="339.0" y="130.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">GitHub Desktop দিয়ে</text>
+  <path d="M439 99 L459 99" fill="none" stroke="#1b4d3a" stroke-width="2" marker-end="url(#leaf)" stroke-linejoin="round"/>
+  <rect x="462" y="40" width="196" height="118" rx="12" fill="#f1f7f3" stroke="#1b4d3a" stroke-width="1.5"/>
+  <text x="560.0" y="84.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">৩. ডেটাবেজ বানান</text>
+  <text x="560.0" y="108.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">Cloudflare D1</text>
+  <text x="560.0" y="130.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">ID বসান wrangler.jsonc-এ</text>
+  <path d="M660 99 L680 99" fill="none" stroke="#1b4d3a" stroke-width="2" marker-end="url(#leaf)" stroke-linejoin="round"/>
+  <rect x="683" y="40" width="196" height="118" rx="12" fill="#f1f7f3" stroke="#1b4d3a" stroke-width="1.5"/>
+  <text x="781.0" y="84.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">৪. Worker চালু করুন</text>
+  <text x="781.0" y="108.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">GitHub যুক্ত করুন</text>
+  <text x="781.0" y="130.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">Save and Deploy</text>
+  <path d="M881 99 L901 99" fill="none" stroke="#1b4d3a" stroke-width="2" marker-end="url(#leaf)" stroke-linejoin="round"/>
+  <rect x="904" y="40" width="196" height="118" rx="12" fill="#fdeec6" stroke="#efb02c" stroke-width="1.5"/>
+  <text x="1002.0" y="84.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">৫. মালিক হোন</text>
+  <text x="1002.0" y="108.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">ADMIN_SETUP_TOKEN দিন</text>
+  <text x="1002.0" y="130.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">/admin/setup খুলুন</text>
+  <text x="20" y="222" font-size="19" font-weight="600" fill="#18231d" text-anchor="start">এরপর থেকে কোড বদলালে</text>
+  <rect x="20" y="244" width="252" height="90" rx="12" fill="#ffffff" stroke="#c9d6ce" stroke-width="1.5"/>
+  <text x="146.0" y="285.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">কম্পিউটারে বদলান</text>
+  <text x="146.0" y="309.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">বা AI agent-কে দিয়ে</text>
+  <path d="M274 289 L294 289" fill="none" stroke="#1b4d3a" stroke-width="2" marker-end="url(#leaf)" stroke-linejoin="round"/>
+  <rect x="296" y="244" width="252" height="90" rx="12" fill="#ffffff" stroke="#c9d6ce" stroke-width="1.5"/>
+  <text x="422.0" y="285.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">GitHub-এ Push</text>
+  <text x="422.0" y="309.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">Commit, তারপর Push origin</text>
+  <path d="M550 289 L570 289" fill="none" stroke="#1b4d3a" stroke-width="2" marker-end="url(#leaf)" stroke-linejoin="round"/>
+  <rect x="572" y="244" width="252" height="90" rx="12" fill="#ffffff" stroke="#c9d6ce" stroke-width="1.5"/>
+  <text x="698.0" y="285.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">Cloudflare নিজে build করে</text>
+  <text x="698.0" y="309.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">npm run build</text>
+  <path d="M826 289 L846 289" fill="none" stroke="#1b4d3a" stroke-width="2" marker-end="url(#leaf)" stroke-linejoin="round"/>
+  <rect x="848" y="244" width="252" height="90" rx="12" fill="#ffffff" stroke="#c9d6ce" stroke-width="1.5"/>
+  <text x="974.0" y="285.0" font-size="17" font-weight="600" fill="#18231d" text-anchor="middle">নতুন সংস্করণ চালু</text>
+  <text x="974.0" y="309.0" font-size="15" font-weight="400" fill="#4a5a51" text-anchor="middle">ডেটাবেজ নিজে মেলে</text>
+  <text x="20" y="380" font-size="17" font-weight="400" fill="#4a5a51" text-anchor="start">পণ্য, দাম, স্টক, ছবি বা লেখা বদলাতে এসব লাগে না। সেগুলো /admin থেকেই বদলায়, সঙ্গে সঙ্গে।</text>
+</svg>
